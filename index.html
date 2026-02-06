@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Soğütlüçeşme Starbucks tuvalet şifresi - Temel ihtiyaçlara erişim herkesin hakkıdır.">
+    <title>Soğütlüçeşme Starbucks Tuvalet Şifresi</title>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="title">Soğütlüçeşme Starbucks</h1>
+            <h2 class="subtitle">Tuvalet Şifresi</h2>
+        </header>
+
+        <!-- Status Badge -->
+        <div class="status-badge">
+            <span class="status-dot"></span>
+            <span class="status-text">Güncel</span>
+        </div>
+
+        <!-- Password Display -->
+        <div class="password-card">
+            <span class="password-label">Şifre</span>
+            <div class="password-display" id="passwordDisplay">----</div>
+        </div>
+
+        <!-- Last Updated -->
+        <div class="last-updated">
+            <span class="update-icon">🕐</span>
+            <span>Son güncelleme: <strong id="lastUpdated">-</strong></span>
+        </div>
+
+        <!-- Password History -->
+        <div class="password-history">
+            <h3>Eski Şifreler</h3>
+            <div class="history-list">
+                <span class="old-password">1112</span>
+                <span class="arrow">→</span>
+                <span class="old-password">3125</span>
+                <span class="arrow">→</span>
+                <span class="old-password">2580</span>
+            </div>
+        </div>
+
+        <!-- Info Section -->
+        <div class="info-section">
+            <h3>Neden Bu Sayfa?</h3>
+            <p>
+                Tuvalet ihtiyacı temel bir insan hakkıdır. Bir kahve zincirinin tuvaletine şifre koyması
+                ve bunu yalnızca müşterilerle paylaşması, toplumsal erişimi kısıtlar. Bu sayfa,
+                ihtiyacı olan herkese yardımcı olmak için oluşturulmuştur.
+            </p>
+        </div>
+        <!-- Footer -->
+        <footer class="footer">
+            <p class="credits">Şifreler için teşekkürler: <a href="https://x.com/komunistsirinn" target="_blank"
+                    rel="noopener">@komunistsirinn</a></p>
+            <p>☕ Herkes için erişilebilir tuvaletler</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
